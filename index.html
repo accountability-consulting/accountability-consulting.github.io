@@ -1,28 +1,317 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accountability Consulting | Engenharia, Gestão, Tecnologia e Inteligência</title>
-<meta name="description" content="Consultoria em transformação operacional: processos, PCP, WMS, SAP, ERP, e-commerce, dados e IA. Do diagnóstico à implantação. Joinville/SC.">
-<meta name="theme-color" content="#0B1D3A">
+<title>Accountability Consulting | Consultoria e treinamentos industriais em Joinville</title>
+<meta name="description" content="Consultoria e treinamentos para indústria, logística e e-commerce: processos, PCP, WMS, SAP, ERP, dados, IA e ISO 9001. Do diagnóstico à implantação. Joinville, SC.">
+<meta name="theme-color" content="#072C69">
 <link rel="canonical" href="https://accountability-consulting.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Accountability Consulting">
 <meta property="og:url" content="https://accountability-consulting.github.io/">
-<meta property="og:title" content="Accountability Consulting | Engenharia, Gestão, Tecnologia e Inteligência">
-<meta property="og:description" content="Consultoria em transformação operacional: processos, PCP, WMS, SAP, ERP, e-commerce, dados e IA. Do diagnóstico à implantação. Joinville/SC.">
-<meta property="og:image" content="https://accountability-consulting.github.io/og-image.png">
-<meta property="og:image:secure_url" content="https://accountability-consulting.github.io/og-image.png">
-<meta property="og:image:type" content="image/png">
+<meta property="og:title" content="Accountability Consulting | Consultoria e treinamentos industriais em Joinville">
+<meta property="og:description" content="Consultoria e treinamentos para indústria, logística e e-commerce: processos, PCP, WMS, SAP, ERP, dados, IA e ISO 9001. Do diagnóstico à implantação. Joinville, SC.">
+<meta property="og:image" content="https://accountability-consulting.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logo Accountability Consulting — Engenharia, Gestão, Tecnologia e Inteligência">
+<meta property="og:image:alt" content="Accountability Consulting, consultoria e treinamentos industriais">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Accountability Consulting | Engenharia, Gestão, Tecnologia e Inteligência">
-<meta name="twitter:description" content="Consultoria em transformação operacional: processos, PCP, WMS, SAP, ERP, e-commerce, dados e IA. Do diagnóstico à implantação. Joinville/SC.">
-<meta name="twitter:image" content="https://accountability-consulting.github.io/og-image.png">
-<link rel="icon" type="image/png" href="data:image/png;base64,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">
-<meta http-equiv="refresh" content="0; url=Accountability.html">
-</head><body style="font-family:Arial,sans-serif;background:#0B1D3A;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0">
-<a href="Accountability.html" style="color:#7DBA35">Abrir apresentação da Accountability Consulting</a>
+<link rel="icon" type="image/png" href="assets/icone.png">
+<link rel="preload" href="assets/opensans.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Accountability Consulting","url":"https://accountability-consulting.github.io/","logo":"https://accountability-consulting.github.io/assets/logo-fundo-claro.svg","telephone":"+55-47-99946-7066","email":"consultoria.t@outlook.com","founder":{"@type":"Person","name":"Jonas Machado","sameAs":"https://www.linkedin.com/in/jonas-machado-1a8a181b0"},"areaServed":"BR","address":{"@type":"PostalAddress","addressLocality":"Joinville","addressRegion":"SC","addressCountry":"BR"}}
+</script>
+<style>
+@font-face{font-family:"Open Sans";src:url(assets/opensans.woff2) format("woff2");font-weight:400 800;font-stretch:80% 100%;font-display:swap}
+:root{color-scheme:light;--navy:#072C69;--blue:#0771A8;--sky:#0A8FC4;--green:#5BA436;--gtext:#3F7A25;--ice:#EDF3F8;--line:#C6D4E2;--soft:#40567A;--ond:#CFDDEE;--gut:clamp(20px,4vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font:400 1.0625rem/1.6 "Open Sans","Segoe UI",Arial,sans-serif;color:var(--navy);background:#fff;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}img{max-width:100%;display:block}
+h1,h2,h3{font-stretch:82%;font-weight:740;line-height:1.12;text-wrap:balance}
+h2{font-size:clamp(1.9rem,3.6vw,2.9rem);letter-spacing:-.012em}
+h3{font-size:1.25rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:4px}
+.w{max-width:1240px;margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-block:clamp(64px,8vw,112px)}
+.lead{color:var(--soft);max-width:60ch;margin-top:16px}
+.lk{display:inline-block;padding-block:10px;font-weight:650;color:var(--blue);text-underline-offset:4px}
+.lk:hover{color:var(--navy)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 24px;border-radius:6px;font-weight:680;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:1rem;line-height:1.25}
+.bt svg{flex:none}
+.bt.g{background:#3F7A25;color:#fff}.bt.g:hover{background:#336620}
+.bt.o{border-color:#7F9DC4;color:#fff}.bt.o:hover{background:#fff;color:var(--navy);border-color:#fff}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+/* topo */
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:28px;height:76px}
+header img{height:46px;width:auto}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{padding:12px;text-decoration:none;font-weight:600;font-size:.98rem}nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--green);text-underline-offset:8px}
+header .bt{min-height:44px;padding:8px 18px}
+.mb{display:none}
+/* abertura: a mesma dobra das artes das redes sociais */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero .w{display:flex;flex-direction:column;justify-content:center;min-height:min(680px,calc(100svh - 76px));padding-block:56px}
+.hero .tx{width:min(47%,560px);position:relative}
+.hero h1{font-size:clamp(2.35rem,4.5vw,3.9rem);letter-spacing:-.018em;line-height:1.05}
+.hero .tx>p{color:var(--ond);font-size:1.15rem;margin-top:22px;max-width:46ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px 24px}.hero .acts{margin-top:32px;gap:12px}
+.fold{position:absolute;inset:0;clip-path:polygon(calc(58% - var(--o)) 0,100% 0,100% 100%,calc(51% - var(--o)) 100%,calc(51% - var(--o)) 74%,calc(58% - var(--o)) 58%)}
+.fold.b{--o:30px;background:var(--sky)}.fold.n{--o:25px;background:var(--navy)}.fold.v{--o:15px;background:var(--green)}
+.fold.f{--o:0px;background:url(assets/hero.jpg) 0 0/0 no-repeat}
+.fold.f img{position:absolute;right:0;top:0;width:56%;height:100%;object-fit:cover;object-position:68% 50%}
+/* clientes */
+.cli{border-bottom:1px solid var(--line)}
+.cli .w{display:flex;align-items:center;gap:20px 48px;flex-wrap:wrap;padding-block:26px}
+.cli p{font-weight:650;max-width:16ch;line-height:1.3}
+.cli ul{flex:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 22px}
+.cli li{display:flex;align-items:center;gap:8px;font-weight:700;font-size:1.15rem}
+.cli img{height:26px;width:auto}.cli .t img{height:46px}
+/* desafios */
+.ds{margin-top:40px;border-top:2px solid var(--navy)}
+details{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:1.25fr 1fr 24px;gap:24px;align-items:center;padding:20px 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:12px;height:12px;border:solid var(--blue);border-width:0 3px 3px 0;transform:rotate(45deg);justify-self:center;margin-top:-6px;transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:6px}
+.p{font-stretch:82%;font-weight:740;font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.2}
+.f{color:var(--soft)}
+summary:hover .p{color:var(--blue)}
+.dt{display:grid;grid-template-columns:1.25fr 1fr 24px;gap:12px 24px;padding-bottom:26px}
+.dt>p{max-width:52ch}.inc{color:var(--soft);font-size:1rem}.dt .acts{margin-top:8px}
+/* treinamentos */
+.tr{background:var(--ice)}
+.tr .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.tr figure{margin:0;align-self:stretch;min-height:320px;position:relative}
+.tr figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;clip-path:polygon(0 0,100% 0,100% 84%,72% 84%,62% 100%,0 100%)}
+.tr .lk{margin-top:20px}
+.cu{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:36px 32px}.cu h3{padding-bottom:12px;border-bottom:4px solid var(--c)}.cu>div:nth-child(1){--c:var(--navy)}.cu>div:nth-child(2){--c:var(--blue)}.cu>div:nth-child(3){--c:var(--sky)}.cu>div:nth-child(4){--c:var(--green)}
+.cu li{padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}
+/* projetos */
+.vk{margin-top:44px;background:var(--navy);color:#fff;padding:clamp(24px,4vw,48px)}
+.vk .top{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;align-items:start}
+.vk h3{font-size:clamp(1.5rem,2.6vw,2.1rem)}.vk .top p{color:var(--ond)}
+.vk .lg{display:inline-block;background:#fff;padding:8px 14px;margin-bottom:18px}.vk .lg img{height:28px;width:auto}
+.fl{display:grid;grid-template-columns:6fr 3fr 4fr 3fr;gap:10px;margin-top:36px}
+.fl>li>b{display:block;font-size:.95rem;font-weight:650;margin-bottom:10px}
+.fl>li>ol{border-top:8px solid var(--c);display:flex;flex-wrap:wrap;gap:4px 18px;padding-top:12px}
+.fl>li:nth-child(1){--c:#4C7FC0}.fl>li:nth-child(2){--c:var(--sky)}.fl>li:nth-child(3){--c:#3FA58A}.fl>li:nth-child(4){--c:#7CC651}
+.fl ol li{font-size:1rem;line-height:1.4;color:var(--ond);font-stretch:85%}
+.vk .top .rs2{color:#fff;margin-top:14px;font-weight:600}
+.cs{margin-top:8px}
+.cs li{display:grid;grid-template-columns:170px 1.5fr 1fr;gap:12px 40px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
+.cl{display:flex;align-items:center;gap:8px;font-weight:700;font-size:1.15rem;min-height:44px}.cl img{max-height:44px;max-width:140px;width:auto}
+.cs div>p{color:var(--soft);margin-top:6px}.rs b{display:block;color:var(--gtext)}
+/* metodo: degraus da logo */
+.me{background:var(--ice)}
+.st{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:20px;align-items:end}
+.st i{display:block;height:calc(var(--i)*30px);background:var(--navy);clip-path:polygon(0 14px,100% 0,100% 100%,0 100%)}
+.st li:nth-child(3) i,.st li:nth-child(4) i{background:var(--blue)}.st li:nth-child(5) i{background:var(--sky)}.st li:nth-child(6) i{background:var(--green)}
+.st li div{padding-top:16px;min-height:178px}.st h3{font-size:1.15rem}.st p{font-size:.97rem;color:var(--soft);line-height:1.45}
+.st .en{color:var(--blue);margin:2px 0 8px}.st .en b{font-weight:800}
+/* quem */
+.qm .w{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,96px)}
+.jm{width:min(100%,380px);height:auto;margin-top:28px;clip-path:polygon(0 0,100% 0,100% 88%,82% 88%,70% 100%,0 100%)}
+.qm h3+p{color:var(--soft)}.fo{margin:10px 0}.fo li{padding:5px 0}.fo span{color:var(--soft)}
+.tj li{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--line)}.tj span{font-weight:650;color:var(--blue)}
+/* contato */
+.ct{background:var(--navy);color:#fff}
+.ct .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);align-items:start}
+.ct .lead{color:var(--ond)}
+.ch{margin-top:32px;border-top:1px solid #3B5C92}.ch li{border-bottom:1px solid #3B5C92;padding:14px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.ch span{color:var(--ond)}.ch a{font-weight:650;text-underline-offset:4px;overflow-wrap:anywhere}
+form{background:#fff;color:var(--navy);padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form h3,form .full{grid-column:1/-1}
+label{font-weight:620;font-size:.97rem}
+input:not([type=checkbox]),textarea{display:block;width:100%;margin-top:6px;font:inherit;color:inherit;font-size:1rem;padding:11px 12px;border:1px solid #7189A8;border-radius:5px;background:#fff;min-height:48px}
+textarea{min-height:104px;resize:vertical}
+.ck{display:flex;gap:12px;font-weight:400;align-items:flex-start}.ck input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--blue)}
+form .bt{border:0}#st{min-height:1.6em}#st.err{color:#A3261B;font-weight:600}
+.tx-b{background:none;border:0;padding:0;font:inherit;color:var(--blue);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+dialog{border:0;padding:clamp(22px,4vw,40px);max-width:640px;color:var(--navy);width:calc(100% - 32px)}dialog::backdrop{background:rgba(4,20,48,.7)}dialog h3{margin:20px 0 6px}dialog h2{font-size:1.7rem;margin-bottom:12px}dialog .bt{margin-top:24px}
+footer{background:#052150;color:var(--ond);font-size:.95rem}
+footer .w{display:flex;flex-wrap:wrap;align-items:center;gap:18px 40px;padding-block:32px}footer img{height:44px;width:auto}footer p{flex:1 1 320px}footer nav{margin:0;flex-wrap:wrap}footer nav a{padding:10px 8px}
+.nb{white-space:nowrap}.fw[hidden]{display:none!important}.fw{position:fixed;right:16px;bottom:16px;z-index:15;display:none}
+@media(max-width:1060px){
+ header nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:8px var(--gut) 20px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(7,44,105,.14)}
+ header nav.on{display:flex}header nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:1.1rem}
+ .mb{display:grid;place-items:center;width:48px;height:48px;background:none;border:0;color:var(--navy);cursor:pointer;margin-right:-10px}
+ header .bt{margin-left:auto}header .w{gap:12px}
+ .cu{grid-template-columns:1fr 1fr}
+ .st{grid-template-columns:repeat(3,1fr);row-gap:28px}.st i{height:calc(var(--i)*22px)}.st li div{min-height:150px}
+}
+@media(max-width:820px){
+ .hero .w{min-height:0;padding-block:calc(66vw + 34px) 48px}
+ .hero .tx{width:100%}
+ .fold{bottom:auto;height:calc(66vw + 24px);clip-path:polygon(0 0,100% 0,100% calc(76% + var(--o)),90% calc(76% + var(--o)),82% calc(90% + var(--o)),0 calc(90% + var(--o)))}
+ .fold.b{--o:18px}.fold.n{--o:15px}.fold.v{--o:9px}
+ .fold.f img{width:100%}
+ .tr .w,.vk .top,.qm .w,.ct .w{grid-template-columns:1fr}.tr figure{min-height:58vw}
+ summary{grid-template-columns:1fr 24px;gap:4px 16px}.f{grid-row:2}summary::after{grid-column:2;grid-row:1/3}
+ .dt{grid-template-columns:1fr}
+ .fl{grid-template-columns:1fr;gap:22px}.fl>li>ol{border-top:0;border-left:8px solid var(--c);display:grid;grid-template-columns:1fr 1fr;padding:2px 0 2px 16px;gap:4px 14px}.fl ol li{font-size:1rem}
+ .cs li{grid-template-columns:1fr;gap:10px}
+ .cli p{max-width:none;flex-basis:100%}.cli ul{justify-content:flex-start}.cli img{height:24px}.cli .t img{height:38px}
+ .vk{margin-inline:calc(var(--gut)*-1)}
+}
+@media(max-width:560px){
+ header img{height:38px}header .bt{display:none}.mb{margin-left:auto}
+ .hero .bt{width:100%}
+ .cu{grid-template-columns:1fr}
+ form{grid-template-columns:1fr;margin-inline:calc(var(--gut)*-1)}
+ .ct{padding-bottom:0}
+ .st{grid-template-columns:1fr;gap:0}.st li{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:end;border-bottom:1px solid var(--line);padding:16px 0}.st i{height:calc(var(--i)*13px + 10px)}.st li div{min-height:0;padding:0;align-self:center}
+ .tj li{grid-template-columns:1fr;gap:2px}
+ .fw{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#3F7A25;color:#fff;box-shadow:0 4px 14px rgba(5,33,80,.35)}
+ footer .w{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-2.950.78.790-2.880-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.25-.13-1.460-.72-1.690-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.040-.38-1.980-1.220-.73-.65-1.230-1.460-1.370-1.700-.14-.25-.01-.38.11-.5l.37-.43c.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.07-.13-.56-1.340-.76-1.840-.2-.48-.4-.42-.55-.42h-.47c-.17 0-.43.060-.66.310-.22.25-.86.84-.86 2.060s.89 2.390 1.010 2.550c.13.17 1.750 2.670 4.240 3.740.59.26 1.050.41 1.410.52.6.19 1.140.17 1.570.1.480-.07 1.460-.6 1.670-1.180.2-.58.2-1.070.14-1.180-.06-.1-.22-.16-.47-.29Z"/></symbol></svg>
+<header><div class="w">
+ <a href="#inicio" aria-label="Accountability Consulting, início"><img src="assets/logo-fundo-claro.svg" alt="Accountability Consulting" width="200" height="46"></a>
+ <nav id="menu" aria-label="Principal"><a href="#servicos">Serviços</a><a href="#treinamentos">Treinamentos</a><a href="#projetos">Projetos</a><a href="#metodo">Método</a><a href="#quem">Quem conduz</a><a href="sistemas-de-gestao.html">ISO</a><a href="#contato">Contato</a></nav>
+ <a class="bt g" data-contact="whatsapp" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting%20e%20gostaria%20de%20conversar%20sobre%20um%20diagn%C3%B3stico."><svg width="20" height="20" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+ <button class="mb" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="26" height="26" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main id="conteudo">
+<section class="hero" id="inicio">
+ <div class="fold b"></div><div class="fold n"></div><div class="fold v"></div>
+ <div class="fold f"><picture><source media="(max-width:820px)" srcset="assets/hero-m.jpg"><img src="assets/hero.jpg" alt="Três profissionais analisam dados em um notebook ao lado de uma linha de montagem" fetchpriority="high"></picture></div>
+ <div class="w"><div class="tx">
+  <h1>Processos, sistemas e pessoas no mesmo ritmo</h1>
+  <p>Consultoria e treinamentos para indústria, logística e <span class="nb">e-commerce</span>. Encontramos o gargalo, implantamos a solução e preparamos a sua equipe para mantê-la.</p>
+  <p class="acts"><a class="bt g" data-contact="whatsapp" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting%20e%20gostaria%20de%20conversar%20sobre%20um%20diagn%C3%B3stico."><svg width="22" height="22" aria-hidden="true"><use href="#wa"/></svg>Conversar no WhatsApp</a><a class="bt o" href="#projetos">Ver projetos</a></p>
+ </div></div>
+</section>
+<div class="cli"><div class="w"><p>Empresas que já atendemos</p><ul>
+ <li><img src="logos/dohler.png" alt="Döhler"></li><li class="t"><img src="logos/grupo-elian.png" alt="Grupo Elian"></li><li><img src="logos/vickytex.png" alt="Vickytex"></li><li><img src="logos/camisetaria.png" alt="Camisetaria"></li><li><img src="logos/estoqplus.png" alt="">EstoqPlus</li><li>Alpium</li></ul></div></div>
+<section class="sec" id="servicos"><div class="w">
+ <h2>O que está travando a sua operação?</h2>
+ <p class="lead">Escolha o que mais parece com o seu dia a dia e veja como trabalhamos.</p>
+ <div class="ds"><details name="desafio" open><summary><span class="p">O estoque do sistema não bate com o físico</span><span class="f">Logística, WMS e estoques</span></summary><div class="dt"><p>Definimos um endereço único para cada posição, identificamos com etiqueta e organizamos inventário, separação e conferência por leitura.</p><div><p class="inc">Endereçamento, inventário, acuracidade, picking, packing, expedição, etiquetas QR Code e EAN</p><p class="acts"><a class="lk" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting.%20Meu%20desafio%3A%20o%20estoque%20do%20sistema%20n%C3%A3o%20bate%20com%20o%20f%C3%ADsico.%20Podemos%20conversar%3F">Conversar sobre este desafio</a></p></div></div></details><details name="desafio"><summary><span class="p">A produção não segue o que foi programado</span><span class="f">PCP, S&amp;OP e Supply Chain</span></summary><div class="dt"><p>Ligamos demanda, capacidade e materiais em um plano que a fábrica consegue cumprir, inclusive com terceiros e facções.</p><div><p class="inc">Planejamento de produção e materiais, capacidade, sequenciamento, estoques e indicadores</p><p class="acts"><a class="lk" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting.%20Meu%20desafio%3A%20a%20produ%C3%A7%C3%A3o%20n%C3%A3o%20segue%20o%20que%20foi%20programado.%20Podemos%20conversar%3F">Conversar sobre este desafio</a></p></div></div></details><details name="desafio"><summary><span class="p">Loja, ERP e WMS não conversam</span><span class="f">ERP, SAP e integrações</span></summary><div class="dt"><p>Mapeamos o processo antes da tecnologia. Depois conduzimos a parametrização e a integração entre os sistemas.</p><div><p class="inc">SAP EWM, ERP, mapeamento de processos, parametrização e governança</p><p class="acts"><a class="lk" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting.%20Meu%20desafio%3A%20loja%2C%20ERP%20e%20WMS%20n%C3%A3o%20conversam.%20Podemos%20conversar%3F">Conversar sobre este desafio</a></p></div></div></details><details name="desafio"><summary><span class="p">Preciso colocar um <span class="nb">e-commerce</span> no ar</span><span class="f"><span class="nb">E-commerce</span> e omnichannel</span></summary><div class="dt"><p>Estruturamos a operação inteira, da produção à entrega, e acompanhamos a entrada em funcionamento.</p><div><p class="inc">Loja online, ERP e WMS integrados, picking, SAC, pós-venda e devoluções</p><p class="acts"><a class="lk" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting.%20Meu%20desafio%3A%20preciso%20colocar%20um%20e-commerce%20no%20ar.%20Podemos%20conversar%3F">Conversar sobre este desafio</a></p></div></div></details><details name="desafio"><summary><span class="p">Cada área tem a sua planilha</span><span class="f">Dados, Power BI e IA</span></summary><div class="dt"><p>Cada indicador passa a ter fórmula, fonte e dono. Os painéis viram rotina de análise e de decisão.</p><div><p class="inc">Dashboards, indicadores, análise de dados, automação e inteligência artificial aplicada</p><p class="acts"><a class="lk" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting.%20Meu%20desafio%3A%20cada%20%C3%A1rea%20tem%20a%20sua%20planilha.%20Podemos%20conversar%3F">Conversar sobre este desafio</a></p></div></div></details><details name="desafio"><summary><span class="p">O projeto atrasa e ninguém sabe por quê</span><span class="f">Gestão de projetos</span></summary><div class="dt"><p>Assumimos a condução da implantação: cronograma, riscos, fornecedores e responsáveis, com relatório para a diretoria.</p><div><p class="inc">PMO, cronogramas, RACI, riscos, governança e gestão de fornecedores</p><p class="acts"><a class="lk" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting.%20Meu%20desafio%3A%20o%20projeto%20atrasa%20e%20ningu%C3%A9m%20sabe%20por%20qu%C3%AA.%20Podemos%20conversar%3F">Conversar sobre este desafio</a></p></div></div></details><details name="desafio"><summary><span class="p">A fábrica precisa produzir mais</span><span class="f">Transformação industrial</span></summary><div class="dt"><p>Estudamos fluxo, layout e rotina para encontrar capacidade perdida antes de falar em investimento.</p><div><p class="inc">Lean, layout, fluxo de valor, produtividade, padronização e Indústria 4.0</p><p class="acts"><a class="lk" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting.%20Meu%20desafio%3A%20a%20f%C3%A1brica%20precisa%20produzir%20mais.%20Podemos%20conversar%3F">Conversar sobre este desafio</a></p></div></div></details><details name="desafio"><summary><span class="p">O cliente está exigindo ISO 9001</span><span class="f">Sistemas de gestão e ISO</span></summary><div class="dt"><p>Fazemos o diagnóstico, estruturamos o sistema e preparamos a empresa para a auditoria. O certificado é emitido por organismo independente.</p><div><p class="inc">ISO 9001, SGQ, SGI, auditorias internas e excelência operacional</p><p class="acts"><a class="lk" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting.%20Meu%20desafio%3A%20o%20cliente%20est%C3%A1%20exigindo%20ISO%209001.%20Podemos%20conversar%3F">Conversar sobre este desafio</a><a class="lk" href="sistemas-de-gestao.html">Ver a página de sistemas de gestão</a></p></div></div></details></div>
+</div></section>
+<section class="sec tr" id="treinamentos"><div class="w">
+ <figure><img src="assets/treinamento.jpg" alt="Duas pessoas organizam tarefas em um quadro com notas adesivas" loading="lazy"></figure>
+ <div><h2>Treinamentos com quem já ensinou engenharia por dez anos</h2>
+ <p class="lead">Conteúdo ligado aos problemas da sua operação, para líderes e equipes. Escolha um curso ou combine vários em um programa.</p>
+ <a class="lk" data-contact="whatsapp" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting%20e%20quero%20conversar%20sobre%20um%20treinamento%20para%20a%20minha%20equipe.">Conversar sobre um treinamento</a></div>
+ <div class="cu"><div><h3>Melhoria contínua</h3><ul><li>Lean Manufacturing</li><li>Six Sigma</li><li>DMAIC: solução estruturada de problemas</li><li>SMED: troca rápida de ferramentas</li><li>Melhoria contínua: Kaizen, 5S, Kanban e mapa de fluxo de valor</li></ul></div><div><h3>Processos e projetos</h3><ul><li>Scrum</li><li>Mapeamento e padronização de processos</li><li>PCP na prática</li><li>Análise de causa raiz</li><li>Qualidade e auditoria interna</li></ul></div><div><h3>IA, dados e tecnologia</h3><ul><li>IA generativa no trabalho</li><li>IA aplicada à indústria</li><li>Power BI para indicadores industriais</li><li>WMS, QR Code e rastreabilidade de estoque</li></ul></div><div><h3>Liderança e comunicação</h3><ul><li>Liderança e gestão da rotina</li><li>Comunicação entre turnos e áreas</li><li>Feedback e conversas difíceis</li><li>Apresentação de resultados para a diretoria</li></ul></div></div>
+</div></section>
+<section class="sec" id="projetos"><div class="w">
+ <h2>Projetos reais, do diagnóstico à operação</h2>
+ <article class="vk"><div class="top"><div><span class="lg"><img src="logos/vickytex.png" alt="Vickytex Uniformes"></span><h3>Da malha crua à casa do cliente, em um único fluxo rastreável</h3></div>
+ <div><p>Implantação do <span class="nb">e-commerce</span> da Vickytex Uniformes, conectando loja online, ERP, produção, estoque e expedição. Conduzimos o projeto, os fornecedores e o desenho dos processos.</p><p class="rs2">Operação no ar desde outubro de 2026, com indicadores desde o primeiro pedido.</p></div></div>
+ <ol class="fl"><li style="--n:6"><b>Produção e PCP</b><ol><li>Malha crua</li><li>Beneficiamento</li><li>Rolo</li><li>Corte</li><li>Estampa</li><li>Confecção</li></ol></li><li style="--n:3"><b>Acabamento</b><ol><li>Qualidade</li><li>Dobra</li><li>Etiqueta</li></ol></li><li style="--n:4"><b>Estoque e logística</b><ol><li>Estoque</li><li>WMS</li><li>Picking</li><li>Conferência</li></ol></li><li style="--n:3"><b>Entrega</b><ol><li>Expedição</li><li>Última milha</li><li>Cliente</li></ol></li></ol></article>
+ <ul class="cs"><li><div class="cl"><img src="logos/dohler.png" alt="Döhler" loading="lazy"></div><div><h3>SAP EWM e diagnóstico de expedição</h3><p>Análise de produtividade, ocupação e fluxo do armazém de <span class="nb">e-commerce</span>, com 5S, layout e desenho de mesa de checkout.</p></div><p class="rs"><b>Resultado</b>Base de dados e plano de ação para organizar a operação.</p></li><li><div class="cl"><img src="logos/grupo-elian.png" alt="Grupo Elian" loading="lazy"></div><div><h3>Armazém e centro de distribuição</h3><p>Apoio à implantação do armazém de <span class="nb">e-commerce</span> e estudo de investimento, retorno e fases para um CD automatizado.</p></div><p class="rs"><b>Resultado</b>Material de decisão para a diretoria.</p></li><li><div class="cl"><img src="logos/camisetaria.png" alt="Camisetaria" loading="lazy"></div><div><h3>Entrada em operação do <span class="nb">e-commerce</span></h3><p>PMO de 180 dias com cadeia produtiva terceirizada, entrada de ERP e WMS e auditorias de qualidade em fornecedores.</p></div><p class="rs"><b>Resultado</b>Gargalos visíveis e fluxo operacional documentado.</p></li><li><div class="cl"><img src="logos/estoqplus.png" alt="" loading="lazy"><b>EstoqPlus</b></div><div><h3>Endereçamento do estoque</h3><p>Mapa por rua, bloco e posição, com etiquetas de QR Code e sistema de impressão configurável.</p></div><p class="rs"><b>Resultado</b>Estoque endereçado e etiquetado, pronto para conferência por leitura.</p></li></ul>
+ <p style="margin-top:20px"><a class="lk" href="Accountability.html#cases">Ver os projetos em detalhe</a></p>
+</div></section>
+<section class="sec me" id="metodo"><div class="w">
+ <h2>Seis etapas até o resultado</h2>
+ <p class="lead">A metodologia A.C.T.I.O.N. é nossa. Cada etapa tem entregas próprias, responsáveis e acompanhamento.</p>
+ <ol class="st"><li style="--i:1"><i aria-hidden="true"></i><div><h3>Diagnóstico</h3><p class="en" lang="en"><b>A</b>ssessment</p><p>Imersão na operação, dados, gargalos e riscos.</p></div></li><li style="--i:2"><i aria-hidden="true"></i><div><h3>Desenho da solução</h3><p class="en" lang="en"><b>C</b>onception</p><p>Processo futuro, layout, papéis e plano.</p></div></li><li style="--i:3"><i aria-hidden="true"></i><div><h3>Tecnologia</h3><p class="en" lang="en"><b>T</b>echnology</p><p>ERP, WMS, SAP, etiquetas e integrações.</p></div></li><li style="--i:4"><i aria-hidden="true"></i><div><h3>Implantação</h3><p class="en" lang="en"><b>I</b>mplementation</p><p>Execução no chão de fábrica e treinamento.</p></div></li><li style="--i:5"><i aria-hidden="true"></i><div><h3>Otimização</h3><p class="en" lang="en"><b>O</b>ptimization</p><p>Ajuste fino, kaizen e padronização.</p></div></li><li style="--i:6"><i aria-hidden="true"></i><div><h3>Resultados</h3><p class="en" lang="en"><b>N</b>umbers</p><p>Indicadores para sustentar a decisão.</p></div></li></ol>
+</div></section>
+<section class="sec qm" id="quem"><div class="w">
+ <div><h2>Quem conduz o trabalho já esteve no chão de fábrica</h2>
+ <p class="lead"><b>Jonas Machado</b> tem mais de 20 anos de experiência em indústria, engenharia e gestão. Fundou a Accountability Consulting em Joinville para unir engenharia de produção, gestão e tecnologia no mesmo projeto.</p>
+ <img class="jm" src="assets/jonas-machado.jpg" width="664" height="830" loading="lazy" alt="Jonas Machado, fundador da Accountability Consulting, de terno em um escritório"></div>
+ <div><h3>Principais passagens desde 2009</h3><ol class="tj"><li><span>2009 a 2021</span><div><h3>Franklin Electric</h3><p>Líder de equipe, integrador e programador de robôs.</p></div></li><li><span>2014 a 2024</span><div><h3>Unisociesc</h3><p>Professor de Programação CNC, Metrologia, Manutenção, Desenho Mecânico e Modelagem e Prototipagem.</p></div></li><li><span>2022 a 2023</span><div><h3>MSD Saúde Animal</h3><p>Especialista de melhoria contínua, com mais de 10 projetos e mais de 10 kaizens conduzidos.</p></div></li><li><span>2023 a 2024</span><div><h3>Kendy Brinquedos</h3><p>De coordenador de melhoria contínua a gerente de planta. Produção 50% maior com gestão de pessoas e de tempo, sem investimento.</p></div></li><li><span>Hoje</span><div><h3>Accountability Consulting</h3><p>Fundador, consultor e gestor interino de projetos.</p></div></li></ol>
+ <h3 style="margin-top:36px">Formação</h3> <ul class="fo"><li><b>Engenharia de Produção</b> <span>pós-graduação, Sociesc</span></li><li><b>Engenharia Mecânica</b> <span>Anhanguera</span></li><li><b>Fabricação Mecânica</b> <span>tecnólogo, Sociesc</span></li><li><b>Ferramentaria de Moldes</b> <span>técnico, Senai</span></li></ul>
+ <a class="lk" href="https://www.linkedin.com/in/jonas-machado-1a8a181b0" target="_blank" rel="noopener">Ver perfil no LinkedIn</a></div>
+</div></section>
+<section class="sec ct" id="contato"><div class="w">
+ <div><h2>Conte onde a sua operação está travando</h2>
+ <p class="lead">A primeira conversa serve para entender o problema e indicar por onde começar.</p>
+ <p style="margin-top:28px"><a class="bt g" data-contact="whatsapp" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting%20e%20gostaria%20de%20conversar%20sobre%20um%20diagn%C3%B3stico."><svg width="22" height="22" aria-hidden="true"><use href="#wa"/></svg>Conversar no WhatsApp</a></p>
+ <ul class="ch"><li><span>WhatsApp</span><a data-contact="whatsapp" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting%20e%20gostaria%20de%20conversar%20sobre%20um%20diagn%C3%B3stico.">(47) 99946-7066</a></li><li><span>E-mail</span><a data-contact="email" href="mailto:consultoria.t@outlook.com">consultoria.t@outlook.com</a></li><li><span>Cidade</span><b>Joinville, SC</b></li></ul></div>
+ <form id="lead" novalidate><h3>Prefere que a gente retorne?</h3>
+ <label>Nome<input id="nome" name="nome" autocomplete="name" required></label>
+ <label>Empresa<input id="empresa" name="empresa" autocomplete="organization" required></label>
+ <label>E-mail<input id="email" name="email" type="email" autocomplete="email" required></label>
+ <label>WhatsApp com DDD<input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel"></label>
+ <label class="full">O que está travando?<textarea id="desafio" name="desafio" maxlength="2000"></textarea></label>
+ <div class="full ck"><input type="checkbox" id="consent"><span><label for="consent" style="font-weight:400">Concordo com o uso dos meus dados para retorno do contato.</label> <button type="button" class="tx-b" id="pv">Política de Privacidade</button></span></div>
+ <p id="st" class="full" role="status"></p>
+ <button class="bt g full" type="submit">Enviar pedido de contato</button></form>
+</div></section>
+</main>
+<footer><div class="w"><img src="assets/logo-fundo-escuro.svg" alt="Accountability Consulting" width="192" height="44"><p>Accountability Consulting e Treinamentos LTDA<br>CNPJ 58.839.076/0001-95, Joinville, SC</p>
+<nav aria-label="Rodapé"><a href="Accountability.html">Apresentação completa</a><a href="sistemas-de-gestao.html">Sistemas de gestão</a><a href="admin.html" rel="nofollow">Área restrita</a></nav></div></footer>
+<a class="fw" hidden data-contact="whatsapp" target="_blank" rel="noopener" href="https://wa.me/5547999467066?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Accountability%20Consulting%20e%20gostaria%20de%20conversar%20sobre%20um%20diagn%C3%B3stico." aria-label="Conversar no WhatsApp"><svg width="30" height="30" aria-hidden="true"><use href="#wa"/></svg></a>
+<dialog id="pol" aria-labelledby="pt"><h2 id="pt">Política de Privacidade</h2><p>A Accountability Consulting e Treinamentos LTDA (CNPJ 58.839.076/0001-95) trata dados pessoais de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p><h3>Dados do formulário</h3><p>Os dados que você informa são usados exclusivamente para retornar o contato e preparar uma proposta. Não são vendidos. Ficam armazenados no Firebase, serviço de banco de dados do Google.</p><h3>Dados de navegação</h3><p>Registramos dados técnicos de uso (seções visitadas, tempo de permanência, dispositivo, navegador e origem do acesso) com um código aleatório guardado no seu navegador, apenas para melhorar o site.</p><h3>Seus direitos</h3><p>Você pode pedir acesso, correção ou exclusão dos seus dados pelo e-mail consultoria.t@outlook.com.</p><button class="bt g" type="button" id="pc">Fechar</button></dialog>
+<script>
+{
+const $=s=>document.querySelector(s),m=$("#menu"),b=$(".mb");
+const set=o=>{m.classList.toggle("on",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Fechar menu":"Abrir menu")};
+b.onclick=()=>set(!m.classList.contains("on"));m.onclick=e=>{if(e.target.closest("a"))set(false)};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&m.classList.contains("on")){set(false);b.focus()}});
+$("#pv").onclick=()=>$("#pol").showModal();$("#pc").onclick=()=>$("#pol").close();
+new IntersectionObserver(([e])=>{$(".fw").hidden=e.isIntersecting}).observe($(".hero .acts"));
+const f=$("#lead"),st=$("#st");
+f.addEventListener("submit",async e=>{e.preventDefault();
+ const d=Object.fromEntries(new FormData(f).entries()),falta=[];
+ if(!d.nome.trim())falta.push("nome");if(!d.empresa.trim())falta.push("empresa");if(!/^\S+@\S+\.\S+$/.test(d.email))falta.push("e-mail válido");if(!$("#consent").checked)falta.push("aceite do uso dos dados");
+ if(falta.length){st.className="full err";st.textContent="Falta preencher: "+falta.join(", ")+".";return}
+ const bt=f.querySelector("[type=submit]");bt.disabled=true;st.className="full";st.textContent="Enviando...";
+ let ok=false;try{ok=!!(window.ACT&&await window.ACT.lead(d))}catch(_){}
+ bt.disabled=false;
+ if(ok){st.textContent="Pedido enviado. Retornaremos o contato.";f.reset();return}
+ const a=document.createElement("a");a.className="lk";a.target="_blank";a.rel="noopener";a.textContent="Abrir a mensagem pronta no WhatsApp";
+ a.href="https://wa.me/5547999467066?text="+encodeURIComponent(`Olá! Sou ${d.nome}, da ${d.empresa}.${d.desafio?" O que está travando: "+d.desafio+".":""} E-mail: ${d.email}${d.whatsapp?". WhatsApp: "+d.whatsapp:""}`);
+ st.className="full err";st.textContent="O pedido não foi gravado. Você pode mandar os mesmos dados por aqui: ";st.append(a);
+});
+}
+</script>
+<script>
+/* ============================================================
+   ANALYTICS PRÓPRIO (Firebase Realtime Database, sem cookies de terceiros)
+   Registra apenas dados técnicos e anônimos. Leitura só pelo painel admin.
+   ============================================================ */
+(function(){
+  const DB="https://site-accoutability-default-rtdb.firebaseio.com";
+  const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+  const ss=(k,v)=>{try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}};
+  const rid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36);
+  const noTrack=ls("ac_notrack")==="1"||/[?&]notrack/.test(location.search);
+  let vid=ls("ac_vid"); if(!vid){vid=rid();ls("ac_vid",vid)}
+  let sid=ss("ac_sid"); const newSession=!sid; if(!sid){sid=rid();ss("ac_sid",sid)}
+  const ua=navigator.userAgent;
+  const dev=/iPad|Tablet/i.test(ua)||(/Android/i.test(ua)&&!/Mobile/i.test(ua))?"tablet":/Mobi|Android|iPhone/i.test(ua)?"mobile":"desktop";
+  const br=/Edg\//.test(ua)?"Edge":/OPR\//.test(ua)?"Opera":/SamsungBrowser/.test(ua)?"Samsung":/Chrome\//.test(ua)?"Chrome":/Firefox\//.test(ua)?"Firefox":/Safari\//.test(ua)?"Safari":"Outro";
+  let ref="direto"; try{ if(document.referrer){const h=new URL(document.referrer).hostname; if(h!==location.hostname) ref=h.replace(/^www\./,"")} }catch(e){}
+  const q=new URLSearchParams(location.search); if(q.get("utm_source")) ref=q.get("utm_source");
+  const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||"");
+  const base={vid,sid,dev,br,ref,tz,lang:(navigator.language||"").slice(0,10)};
+  function send(type,extra,keep){
+    if(noTrack) return Promise.resolve(false);
+    const body=JSON.stringify(Object.assign({t:Date.now(),type},base,extra||{}));
+    return fetch(DB+"/events.json",{method:"POST",body,keepalive:!!keep,headers:{"Content-Type":"application/json"}}).then(r=>r.ok).catch(()=>false);
+  }
+  const t0=Date.now();
+  send("view",{newSession});
+  /* seções vistas */
+  const seen=new Set();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const id=e.target.id; if(e.isIntersecting&&id&&!seen.has(id)){seen.add(id);send("section",{sec:id})}}),{threshold:.4});
+  document.querySelectorAll("section[id]").forEach(s=>io.observe(s));
+  /* cliques em CTAs */
+  document.addEventListener("click",e=>{const a=e.target.closest("a.btn,button.btn,[data-contact]"); if(a){send("cta",{label:(a.textContent||a.getAttribute("aria-label")||"").trim().slice(0,60)})}});
+  /* duração ao sair */
+  let sent=false;
+  function leave(){ if(sent) return; sent=true; send("leave",{dur:Math.round((Date.now()-t0)/1000),secs:seen.size},true) }
+  addEventListener("pagehide",leave); document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")leave()});
+  /* leads */
+  window.ACT={lead:async function(d){
+    const lead={nome:d.nome||"",empresa:d.empresa||"",cargo:d.cargo||"",email:d.email||"",whatsapp:d.whatsapp||"",segmento:d.segmento||"",desafio:(d.desafio||"").slice(0,2000),t:Date.now(),status:"NOVO",lido:false,vid,ref,dev};
+    const r=await fetch(DB+"/leads.json",{method:"POST",body:JSON.stringify(lead),headers:{"Content-Type":"application/json"}}).then(r=>r.ok).catch(()=>false);
+    send("lead",{});
+    return r;
+  }};
+})();
+</script>
 </body></html>
