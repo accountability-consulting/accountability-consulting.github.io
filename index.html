@@ -261,10 +261,9 @@ f.addEventListener("submit",async e=>{e.preventDefault();
  const bt=f.querySelector("[type=submit]");bt.disabled=true;st.className="full";st.textContent="Enviando...";
  let ok=false;try{ok=!!(window.ACT&&await window.ACT.lead(d))}catch(_){}
  bt.disabled=false;
- if(ok){st.textContent="Pedido enviado. Retornaremos o contato.";f.reset();return}
  const a=document.createElement("a");a.className="lk";a.target="_blank";a.rel="noopener";a.textContent="Abrir a mensagem pronta no WhatsApp";
  a.href="https://wa.me/5547999467066?text="+encodeURIComponent(`Olá! Sou ${d.nome}, da ${d.empresa}.${d.desafio?" O que está travando: "+d.desafio+".":""} E-mail: ${d.email}${d.whatsapp?". WhatsApp: "+d.whatsapp:""}`);
- st.className="full err";st.textContent="O pedido não foi gravado. Você pode mandar os mesmos dados por aqui: ";st.append(a);
+ st.className=ok?"full":"full err";st.textContent=ok?"Pedido enviado. Retornaremos o contato. Se quiser agilizar: ":"O pedido não foi gravado. Você pode mandar os mesmos dados por aqui: ";st.append(a);if(ok)f.reset();
 });
 }
 </script>
